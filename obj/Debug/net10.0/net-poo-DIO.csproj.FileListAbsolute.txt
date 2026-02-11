@@ -1,0 +1,14 @@
+C:\Users\arthu\Projects\net-poo-DIO\bin\Debug\net10.0\net-poo-DIO.exe
+C:\Users\arthu\Projects\net-poo-DIO\bin\Debug\net10.0\net-poo-DIO.deps.json
+C:\Users\arthu\Projects\net-poo-DIO\bin\Debug\net10.0\net-poo-DIO.runtimeconfig.json
+C:\Users\arthu\Projects\net-poo-DIO\bin\Debug\net10.0\net-poo-DIO.dll
+C:\Users\arthu\Projects\net-poo-DIO\bin\Debug\net10.0\net-poo-DIO.pdb
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\net-poo-DIO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\net-poo-DIO.AssemblyInfoInputs.cache
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\net-poo-DIO.AssemblyInfo.cs
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\net-poo-DIO.csproj.CoreCompileInputs.cache
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\net-poo-DIO.dll
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\refint\net-poo-DIO.dll
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\net-poo-DIO.pdb
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\net-poo-DIO.genruntimeconfig.cache
+C:\Users\arthu\Projects\net-poo-DIO\obj\Debug\net10.0\ref\net-poo-DIO.dll
